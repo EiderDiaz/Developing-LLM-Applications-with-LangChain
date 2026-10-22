@@ -4,8 +4,12 @@ version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
     "langchain>=1.4.6",
+    "langchain-community>=0.4.2",
     "langchain-openai>=1.7.2",
+    "mypy-extensions>=1.1.0",
+    "pandas>=3.0.6",
     "python-dotenv>=1.2.4",
+    "wikipedia>=1.4.0",
 ]
 
 [dependency-groups]
